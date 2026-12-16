@@ -58,5 +58,6 @@ License: MIT (see `LICENSE`).
 | [`yb/`](yb/) | D. Leites, *On the Yang--Baxter equation and Lie superalgebras* (accepted by Theoretical and Mathematical Physics) | `yb-v1` |
 | [`iljabook/`](iljabook/) | I. R. Miklaszewski, *The algebraic language of differential equations*, edited by D. Leites (in preparation) | `iljabook-v1` |
 | [`iljadl/`](iljadl/) | D. Leites, I. R. Miklaszewski, *Supersymmetries of differential equations; semiholonomic jets* (in preparation) | `iljadl-v1` |
+| [`abthree/`](abthree/) | D. Leites, O. Lozhechnyk, *The exceptional Lie superalgebra ab(3) as an analog of e_8* (in preparation) | `abthree-v1` |
 
 Cite a folder by its link, e.g. `https://github.com/sash-repo/super-public/tree/main/borcmod`.
