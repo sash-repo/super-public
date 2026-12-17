@@ -13,7 +13,7 @@ License: MIT (see `LICENSE`).
 | [`borvinrel/`](borvinrel/) | P. Grozman, A. Krutov, A. Lebedev, D. Leites, O. Lozhechnyk, *Vinberg's theorem, Borcherds superalgebras, and presentations* (in preparation) | `borvinrel-v1` |
 | [`cssei/`](cssei/) | D. Leites, O. Lozhechnyk, *New simple modular Lie (super)algebras* (in preparation) | `cssei-v1` |
 | [`dpcohom/`](dpcohom/) | D. Leites, O. Lozhechnyk, *Cohomology of Lie (super)algebras in characteristic 2 as a derived functor* (in preparation) | `dpcohom-v1` |
-| [`egorov/`](egorov/) | G. Egorov, D. Leites, *How to superize gl(infinity)* (in preparation; earlier version arXiv:2205.07046) | `egorov-v1` |
+| [`egorov/`](egorov/) | G. Egorov, D. Leites, *How to superize gl(infinity)* (in preparation; earlier version arXiv:2205.07046) | `egorov-v2` |
 | [`freeslie/`](freeslie/) | D. Leites, O. Lozhechnyk, *Free Lie superalgebras in characteristics 2 and 3, and reflections of roots in characteristic p* (in preparation) | `freeslie-v1` |
 | [`grozall/`](grozall/) | D. Leites, O. Lozhechnyk, *P. Grozman operators on symplectic, periplectic, contact and pericontact (super)manifolds* (in preparation) | `grozall-v1` |
 | [`howe/`](howe/) | D. Leites, O. Lozhechnyk, I. Shchepochkina, *Howe duality on (hyper)Kähler supermanifolds* (in preparation) | `howe-v1` |
@@ -25,7 +25,7 @@ License: MIT (see `LICENSE`).
 | [`sandall/`](sandall/) | P. Grozman, A. Krutov, D. Leites, O. Lozhechnyk, *Sandwiches, filtered deformations and normal shapes in modular Lie (super)algebras* (in preparation) | `sandall-v1` |
 | [`shclumn/`](shclumn/) | D. Leites, I. Shchepochkina, *The classification of simple complex Lie superalgebras of polynomial vector fields and their deformations* (survey, in preparation) | `shclumn-v1` |
 | [`svodd/`](svodd/) | D. Leites, O. Lozhechnyk, *Simple singularities of functions on supermanifolds with odd parameters* (in preparation) | `svodd-v1` |
-| [`domvera/`](domvera/) | D. Leites, *Dominant weights, systems of simple roots, and reflections* (in preparation) | `domvera-v1` |
+| [`domvera/`](domvera/) | D. Leites, *Dominant weights, systems of simple roots, and reflections* (Appendix 2 of *How to superize gl(infinity)*, in preparation) | `domvera-v2` |
 | [`index/`](index/) | D. Leites, *The Index Theorem for Homogeneous Differential Operators on Supermanifolds, and Chern Classes* (in preparation) | `index-v1` |
 | [`igo/`](igo/) | D. Leites, I. Shchepochkina, *Homogeneous supermanifolds whose base is a Hermitian symmetric space* (in preparation) | `igo-v1` |
 | [`dsmode/`](dsmode/) | A. Krutov, D. Leites, J. Shang, *Duflo--Serganova homology for exceptional modular Lie superalgebras with Cartan matrix* (in preparation) | `dsmode-v1` |
